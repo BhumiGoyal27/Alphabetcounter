@@ -1,0 +1,2 @@
+# Alphabetcounter
+calcultes aphabet counts
